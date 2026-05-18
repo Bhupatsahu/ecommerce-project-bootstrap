@@ -1,0 +1,50 @@
+/* Only small custom CSS. Bootstrap handles almost all layout and UI. */
+
+.product-img {
+  height: 190px;
+  object-fit: contain;
+}
+
+.detail-img {
+  max-height: 320px;
+  object-fit: contain;
+}
+
+.product-open {
+  cursor: pointer;
+}
+
+.toast-message {
+  display: none;
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 1080;
+  max-width: min(360px, calc(100vw - 32px));
+  padding: 12px 16px;
+  color: #ffffff;
+  background: #198754;
+  border-radius: 8px;
+  box-shadow: 0 0.75rem 2rem rgba(0, 0, 0, 0.18);
+}
+
+body.dark {
+  background-color: #0f172a !important;
+}
+
+body.dark .card,
+body.dark .navbar,
+body.dark .card-header,
+body.dark .list-group-item {
+  background-color: #111827 !important;
+  color: #f8fafc;
+  border-color: #273449;
+}
+
+body.dark .form-control,
+body.dark .form-select,
+body.dark .input-group-text {
+  background-color: #0b1220;
+  color: #f8fafc;
+  border-color: #273449;
+}
